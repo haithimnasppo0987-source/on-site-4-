@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="CSS/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+
+<body>
+    <nav class="navbar custom-navbar navbar-expand-sm navbar-dark">
+        <div class="container">
+            <a class="navbar-brand fw-bold fs-2 " href="#">furni</a>
+            <button class="navbar-toggler d-lg-none" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapsibleNavId" aria-controls="collapsibleNavId" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="collapsibleNavId">
+                <ul class="navbar-nav ms-auto mt-2 mt-lg-0 custom-navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html" aria-current="page">Home
+                            <span class="visually-hidden">(current)</span></a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="shop.html" aria-current="page">shop
+                            <span class="visually-hidden">(current)</span></a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="about.html" aria-current="page">about us
+                            <span class="visually-hidden">(current)</span></a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="servises.html" aria-current="page">servises
+                            <span class="visually-hidden">(current)</span></a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="blog.html" aria-current="page">blog
+                            <span class="visually-hidden">(current)</span></a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="contact.html" aria-current="page">contact us
+                            <span class="visually-hidden">(current)</span></a>
+                    </li>
+                </ul>
+                <ul class="custom-navbar-cta navbar-nav ms-5">
+                    <li class="nav-item"><a class="nav-link" href="#"><img src="images/user.svg" alt="User"></a></li>
+                    <li class="nav-item"><a class="nav-link" href="cart.html"><img src="images/cart.svg" alt="Cart"></a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <div class="hero">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-5">
+                    <div class="intro-excerpt">
+                        <h1>cart</h1>
+                        <p class="mb-4">Lorem ipsum dolor sit amet consectetur adipisicing elit. Tenetur accusantium
+                            iusto neque velit eius. Quisquam enim iste quidem id tempora ea ipsa autem, odio natus?</p>
+                        <p>
+                            <a href="shop.html" class="btn btn-warning me-2 col-btn1">Shop Now</a>
+                            <a href="#" class="btn btn-outline-light col-btn1">Explore</a>
+                        </p>
+                    </div>
+                </div>
+                <div class="col-lg-7">
+                    <div class="hero-img-wrap">
+                        <img src="images/couch.png" class="img-fluid rounded-top" alt="" />
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <section class=" mt-5">
+        <div class="container">
+            <div class="row mb-5">
+                <form class="col-md-12" method="post">
+                    <div class="site-blocks-table">
+                        <table class="table">
+                            <thead>
+                                <tr>
+                                    <th class="product-thumbnail">Image</th>
+                                    <th class="product-name">Product</th>
+                                    <th class="product-price">Price</th>
+                                    <th class="product-quantity">Quantity</th>
+                                    <th class="product-total">Total</th>
+                                    <th class="product-remove">Remove</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <!-- Product 1 -->
+                                <tr>
+                                    <td class="product-thumbnail">
+                                        <img src="images/product-1.png" alt="Product Image" class="img-fluid">
+                                    </td>
+                                    <td class="product-name">
+                                        <h2 class="h5 text-black">Product 1</h2>
+                                    </td>
+                                    <td>$49.00</td>
+                                    <td>
+                                        <div class="input-group mb-3 d-flex align-items-center quantity-container"
+                                            style="max-width: 250px;">
+                                            <div class="input-group-prepend">
+                                                <button class="btn btn-outline-black decrease"
+                                                    type="button">&minus;</button>
+                                            </div>
+                                            <input type="text" class="form-control text-center quantity-amount"
+                                                value="1">
+                                            <div class="input-group-append">
+                                                <button class="btn btn-outline-black increase"
+                                                    type="button">&plus;</button>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td>$49.00</td>
+                                    <td>
+                                        <a href="#" class="btn btn-black btn-sm">X</a>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="product-thumbnail " style="width: 250px;">
+                                        <img src="images/product-2.png" alt="Product Image" class="img-fluid">
+                                    </td>
+                                    <td class="product-name">
+                                        <h2 class="h5 text-black">Product 2</h2>
+                                    </td>
+                                    <td>$49.00</td>
+                                    <td>
+                                        <div class="input-group mb-3 d-flex align-items-center quantity-container"
+                                            style="max-width: 120px;">
+                                            <div class="input-group-prepend">
+                                                <button class="btn btn-outline-black decrease"
+                                                    type="button">&minus;</button>
+                                            </div>
+
+                                            <input type="text" class="form-control text-center quantity-amount"
+                                                value="1">
+
+                                            <div class="input-group-append">
+                                                <button class="btn btn-outline-black increase"
+                                                    type="button">&plus;</button>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td>$49.00</td>
+                                    <td>
+                                        <a href="#" class="btn btn-black btn-sm">X</a>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+    <section>
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="d-flex align-center p-3">
+                        <button class="btn btn-dark btn-sm btn-block button3 me-3"> Update Cart </button>
+                        <button class="btn btn-dark btn-sm btn-block button3 "> Continue Shopping </button>
+                    </div>
+
+                    <div class="row">
+                        <div class="col-md-12">
+                            <label class="text-black h4" for="coupon">Coupon</label>
+                            <p>Enter your coupon code if you have one.</p>
+                        </div>
+
+                        <div class="col-md-8 mb-3 mb-md-0">
+                            <input type="text" class="form-control py-3" id="coupon" placeholder="Coupon Code">
+                        </div>
+
+                        <div class="col-md-4">
+                            <button class="btn btn-dark button3"> Apply Coupon </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 pl-5">
+                    <div class="row justify-content-end">
+                        <div class="col-md-7">
+                            <div class="row">
+                                <div class="col-md-12 text-right border-bottom mb-5">
+                                    <h3 class="text-black h4 text-uppercase">Cart Totals</h3>
+                                </div>
+                            </div>
+
+                            <div class="row mb-3">
+                                <div class="col-md-6">
+                                    <span class="text-black">Subtotal</span>
+                                </div>
+                                <div class="col-md-6 text-right">
+                                    <strong class="text-black">$230.00</strong>
+                                </div>
+                            </div>
+
+                            <div class="row mb-5">
+                                <div class="col-md-6">
+                                    <span class="text-black">Total</span>
+                                </div>
+                                <div class="col-md-6 text-right">
+                                    <strong class="text-black">$230.00</strong>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-12">
+                                    <button class="btn btn-dark btn-lg py-3 btn-block button3"
+                                        onclick="window.location='checkout.html'">
+                                        Proceed To Checkout
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <div class="container">
+            <div class="row relative align-items-center">
+                <div class="col-lg-7">
+                    <h3>Subscribe to Newsletter</h3>
+                    <form action="" class="form">
+                        <div class="row ">
+                            <div class="col-lg-4 ">
+                                <input type="text" placeholder="Enter Your Name" class="form-control p-3">
+                            </div>
+                            <div class="col-lg-4 ">
+                                <input type="email" placeholder="Enter Your Email" class="form-control p-3">
+                            </div>
+                            <div class="col-lg-4 ">
+                                <button class="btn btn-primary button2">
+                                    <span class="fa fa-paper-plane"></span>
+                                </button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+                <div class="col-lg-5">
+                    <div class="sofa absolute ">
+                        <img src="./images/sofa.png" alt="">
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-4">
+                    <div class="mb-5">
+                        <a href="#" class="footer-logo">Furni</a>
+                    </div>
+                    <p class="mb-4">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Consequuntur repellat
+                        maiores officia necessitatibus quo enim amet! Cum deleniti ut maiores molestias, similique natus
+                        tempora maxime a voluptates quisquam optio ratione!</p>
+                    <div class="d-inline-block custom-social">
+
+                        <a href="#"><span class="fa fa-brands fa-facebook-f"></span></a>
+                        <a href="#"><span class="fa fa-brands fa-twitter"></span></a>
+                        <a href="#"><span class="fa fa-brands fa-instagram"></span></a>
+                        <a href="#"><span class="fa fa-brands fa-linkedin"></span></a>
+                    </div>
+
+                </div>
+                <div class="col-lg-2 mt-5">
+                    <ul class="list-unstyled">
+                        <li><a href="#">About us</a></li>
+                        <li><a href="#">Services</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Contact us</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 mt-5">
+                    <ul class="list-unstyled">
+                        <li><a href="#">Support</a></li>
+                        <li><a href="#">Knowledge base</a></li>
+                        <li><a href="#">Live chat</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 mt-5">
+                    <ul class="list-unstyled">
+                        <li><a href="#">Jobs</a></li>
+                        <li><a href="#">Our team</a></li>
+                        <li><a href="#">Leadership</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 mt-5">
+                    <ul class="list-unstyled">
+                        <li><a href="#">Nordic Chair</a></li>
+                        <li><a href="#">Kruzo Aero</a></li>
+                        <li><a href="#">Ergonomic Chair</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr>
+            <div class="row">
+                <div class="col-lg-6">
+                    <p class="mb-2 text-center text-lg-start">
+                        Copyright &copy;
+                        <script>document.write(new Date().getFullYear());</script>
+                        . All Rights Reserved. — Designed with love by
+                        <a href="https://untree.co">Untree.co</a>
+                        Distributed By
+                        <a href="https://themewagon.com">ThemeWagon</a>
+                    </p>
+                </div>
+                <div class="col-lg-6 text-center text-lg-end">
+                    <ul class="list-unstyled d-inline-flex ms-auto">
+                        <li class="me-4"><a href="#">Terms &amp; Conditions</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+
+
+</body>
+
+</html>
